@@ -56,10 +56,11 @@ def main():
     out = DIST / f"HollowPixels-{version()}.zip"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         for name, src in FILES:
-            z.write(src, f"HollowPixels/{name}")
+            # Files at the zip's root: Lumafly/Scarab unpack it into Mods/HollowPixels/ themselves.
+            z.write(src, name)
     print(f"{out}  ({out.stat().st_size / 1e6:.1f} MB, {len(FILES)} files)")
     for name, _ in FILES:
-        print("  HollowPixels/" + name)
+        print("  " + name)
 
 
 if __name__ == "__main__":

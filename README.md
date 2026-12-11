@@ -5,8 +5,8 @@ A Hollow Knight mod that turns the whole game into pixel art, live, from the gam
 
 ## 설치 / Install
 
-1. Hollow Knight Modding API(Lumafly, Scarab 등)가 설치되어 있어야 해요. Requires the Hollow Knight Modding API (install with Lumafly or Scarab).
-2. `HollowPixels` 폴더를 `Hollow Knight/hollow_knight_Data/Managed/Mods/` 안에 넣어요. Put the `HollowPixels` folder in `hollow_knight_Data/Managed/Mods/`.
+1. Lumafly나 Scarab에서 HollowPixels를 찾아 설치해요. Install HollowPixels from Lumafly or Scarab.
+2. 직접 설치할 때는 Modding API를 깔고, zip을 `Hollow Knight/hollow_knight_Data/Managed/Mods/HollowPixels/` 폴더에 풀어요. By hand: install the Modding API, then unzip into `hollow_knight_Data/Managed/Mods/HollowPixels/`.
 3. 게임을 켜고 세이브를 불러오세요. Start the game and load a save.
 
 ## 처음 실행할 때 / First run
