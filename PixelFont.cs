@@ -27,7 +27,8 @@ namespace HollowPixels
             string json = Path.Combine(FontDir, name + ".json");
             if (!File.Exists(png) || !File.Exists(json))
             {
-                HollowPixelsMod.Instance.LogWarn("Pixel font files missing: " + png);
+                // Galmuri isn't shipped in the public release; only the optional PixelFontMode 2 uses it.
+                HollowPixelsMod.Instance.Log("No Galmuri font (" + name + "): PixelFontMode 2 is off");
                 return;
             }
 
@@ -191,7 +192,7 @@ namespace HollowPixels
             string path = Path.Combine(Path.Combine(HudDumper.ModDir, "Bundles"), "hp_fonts");
             if (!File.Exists(path))
             {
-                HollowPixelsMod.Instance.LogWarn("No font bundle at " + path + " - menus keep their font");
+                HollowPixelsMod.Instance.Log("No menu font bundle: menu text uses the game's font drawn as pixels");
                 return;
             }
             var bundle = AssetBundle.LoadFromFile(path);

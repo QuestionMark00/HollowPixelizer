@@ -56,7 +56,7 @@ The mod ships none of the game's art or fonts: it makes them from your own copy 
 키보드 윗줄 숫자키를 써서 숫자패드가 없는 키보드에서도 쓸 수 있어요. DebugMod가 쓰는 F키와도 겹치지 않아요. Uses the number row, so tenkeyless keyboards work; no clash with DebugMod's F-keys.
 
 메뉴에서 뺀 항목은 키나 설정 파일(`LocalLow\Team Cherry\Hollow Knight\HollowPixelsMod.GlobalSettings.json`)로 바꿀 수 있어요. Options left out of the menu are in the settings file:
-`DominantColor`/`KeepOutlines`/`StableColors`(방식 Method, Ctrl+2), `PixelFontMode` 2 + `FontName`(갈무리 Galmuri7/9/11), `FontPx`(글자 픽셀 크기), `PaletteDither`, `PaletteAccents`(고정 강조색 8개, 16진 색 목록), `PixelScenery`(실험용 배경 다시 그리기), `ExportArt`.
+`DominantColor`/`KeepOutlines`/`StableColors`(방식 Method, Ctrl+2), `FontPx`(글자 픽셀 크기), `PaletteDither`, `PaletteAccents`(고정 강조색 8개, 16진 색 목록), `PixelScenery`(실험용 배경 다시 그리기), `ExportArt`.
 
 ## 직접 그린 그림 넣기 / Hand-drawn art
 
@@ -75,5 +75,4 @@ The mod ships none of the game's art or fonts: it makes them from your own copy 
 ## 라이선스 / Credits
 
 - 모드 코드와 셰이더: HollowPixelizer 제작자.
-- Galmuri 글꼴: Copyright (c) 2019-2025 Lee Minseo (quiple@quiple.dev), SIL Open Font License 1.1 — `LICENSE-Galmuri.txt`.
 - Hollow Knight와 그 그림·글꼴은 Team Cherry의 것이며 이 모드에 포함되어 있지 않아요. Hollow Knight and its art belong to Team Cherry and are not included.
