@@ -1,12 +1,12 @@
-# HollowPixels
+# HollowPixelizer
 
 Hollow Knight를 픽셀 아트처럼 보이게 하는 모드예요. 그림을 따로 그려 넣지 않고, 화면과 게임 자체의 그림을 실시간으로 도트로 바꿔요.
 A Hollow Knight mod that turns the whole game into pixel art, live, from the game's own pictures.
 
 ## 설치 / Install
 
-1. Lumafly나 Scarab에서 HollowPixels를 찾아 설치해요. Install HollowPixels from Lumafly or Scarab.
-2. 직접 설치할 때는 Modding API를 깔고, zip을 `Hollow Knight/hollow_knight_Data/Managed/Mods/HollowPixels/` 폴더에 풀어요. By hand: install the Modding API, then unzip into `hollow_knight_Data/Managed/Mods/HollowPixels/`.
+1. Lumafly나 Scarab에서 HollowPixelizer를 찾아 설치해요. Install HollowPixelizer from Lumafly or Scarab.
+2. 직접 설치할 때는 Modding API를 깔고, zip을 `Hollow Knight/hollow_knight_Data/Managed/Mods/HollowPixelizer/` 폴더에 풀어요. By hand: install the Modding API, then unzip into `hollow_knight_Data/Managed/Mods/HollowPixelizer/`.
 3. 게임을 켜고 세이브를 불러오세요. Start the game and load a save.
 
 ## 처음 실행할 때 / First run
@@ -24,7 +24,7 @@ The mod ships none of the game's art or fonts: it makes them from your own copy 
 
 ## 설정과 키 / Settings and keys
 
-설정 → MODS → HollowPixels 에는 자주 쓰는 11가지만 있어요. Options → Mods → HollowPixels has the 11 everyday settings:
+설정 → MODS → HollowPixelizer 에는 자주 쓰는 11가지만 있어요. Options → Mods → HollowPixelizer has the 11 everyday settings:
 
 | 항목 Item | 선택지 Choices |
 |---|---|
@@ -62,7 +62,7 @@ The mod ships none of the game's art or fonts: it makes them from your own copy 
 
 자동으로 만든 도트 그림 대신 직접 그린 그림을 쓸 수 있어요. Replace any automatic pixel sprite with your own drawing.
 
-1. 설정 파일에서 `"ExportArt": true`로 바꾸고 게임을 조금 하면, 화면에 나온 그림이 `Mods/HollowPixels/Overrides/_export/x<크기>/<묶음>/<이름>.png`로 저장돼요. Turn on Export art; drawn sprites are saved there.
+1. 설정 파일에서 `"ExportArt": true`로 바꾸고 게임을 조금 하면, 화면에 나온 그림이 `Mods/HollowPixelizer/Overrides/_export/x<크기>/<묶음>/<이름>.png`로 저장돼요. Turn on Export art; drawn sprites are saved there.
 2. 고칠 그림을 `Overrides/<묶음>/<이름>.png`로 복사해서 그리세요(PNG 한 칸 = 화면의 큰 픽셀 하나). 묶음은 캐릭터면 그 캐릭터 이름(예: `Knight`), 배경이면 `Scenery`예요. Copy one to `Overrides/<group>/<name>.png` and edit it; one PNG pixel = one big pixel.
 3. 게임에서 Ctrl+9를 누르면 바로 바뀌어요. 다른 크기로 그린 그림은 늘이거나 줄여서 맞춰요. Press Ctrl+9 to reload.
 
@@ -74,6 +74,6 @@ The mod ships none of the game's art or fonts: it makes them from your own copy 
 
 ## 라이선스 / Credits
 
-- 모드 코드와 셰이더: HollowPixels 제작자.
+- 모드 코드와 셰이더: HollowPixelizer 제작자.
 - Galmuri 글꼴: Copyright (c) 2019-2025 Lee Minseo (quiple@quiple.dev), SIL Open Font License 1.1 — `LICENSE-Galmuri.txt`.
 - Hollow Knight와 그 그림·글꼴은 Team Cherry의 것이며 이 모드에 포함되어 있지 않아요. Hollow Knight and its art belong to Team Cherry and are not included.

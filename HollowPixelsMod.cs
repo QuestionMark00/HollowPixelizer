@@ -234,7 +234,7 @@ namespace HollowPixels
                 // Sound features: only in builds made with -p:Sound=true (not in the public release yet).
                 new IMenuMod.MenuEntry("8-bit sounds", SfxCrusher.Levels, "Sound effects as gritty old-console samples (NPC voices stay as they are)",
                     i => Settings.SfxCrush = i, () => System.Math.Max(0, System.Math.Min(2, Settings.SfxCrush))),
-                new IMenuMod.MenuEntry("Chiptune music", onOff, "8-bit versions of the music (tracks in Mods/HollowPixels/Music); changes from the next room",
+                new IMenuMod.MenuEntry("Chiptune music", onOff, "8-bit versions of the music (tracks in the mod's Music folder); changes from the next room",
                     i => Settings.ChipMusic = i == 1, () => Settings.ChipMusic ? 1 : 0),
 #endif
             };
@@ -247,7 +247,8 @@ namespace HollowPixels
 
         public static GlobalSettings Settings { get; private set; } = new GlobalSettings();
 
-        public HollowPixelsMod() : base("HollowPixels")
+        // Class name stays HollowPixelsMod so existing settings files (HollowPixelsMod.GlobalSettings.json) keep working.
+        public HollowPixelsMod() : base("HollowPixelizer")
         {
             Instance = this;
         }

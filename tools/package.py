@@ -1,5 +1,5 @@
 """
-Builds the shareable zip of HollowPixels: only the mod's own code, shaders and the Galmuri font
+Builds the shareable zip of HollowPixelizer: only the mod's own code, shaders and the Galmuri font
 (SIL OFL). Nothing made from the game's art or fonts goes in: players' copies make those on
 first run (FontGenerator, UiArtBuilder, CharacterArt).
 
@@ -7,7 +7,7 @@ The DLL comes from the release build (bin/Release, built without -p:Sound=true s
 8-bit sounds stay out); shaders and Galmuri come from the installed mod (enabled or Disabled in Lumafly).
 
   dotnet build -c Release -p:ModsPath=<somewhere else>   (don't overwrite your own install)
-  python package.py            -> dist/HollowPixels-<version>.zip
+  python package.py            -> dist/HollowPixelizer-<version>.zip
 """
 
 import re
@@ -17,12 +17,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 _MODS = Path(r"C:\Users\PC\Desktop\steam\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\Mods")
-MOD = next((p for p in (_MODS / "HollowPixels", _MODS / "Disabled" / "HollowPixels") if p.exists()), _MODS / "HollowPixels")
-DLL = ROOT / "bin" / "Release" / "net472" / "HollowPixels.dll"
+# The local install may still be in the old "HollowPixels" folder.
+_CANDIDATES = [_MODS / n for n in ("HollowPixelizer", "HollowPixels")] + [_MODS / "Disabled" / n for n in ("HollowPixelizer", "HollowPixels")]
+MOD = next((p for p in _CANDIDATES if (p / "Bundles").exists()), _CANDIDATES[0])
+DLL = ROOT / "bin" / "Release" / "net472" / "HollowPixelizer.dll"
 DIST = ROOT / "dist"
 
 FILES = [
-    ("HollowPixels.dll", DLL),
+    ("HollowPixelizer.dll", DLL),
     ("Bundles/hp_shaders", MOD / "Bundles" / "hp_shaders"),
     ("Bundles/hp_fonts", MOD / "Bundles" / "hp_fonts"),
     ("README.md", ROOT / "README.md"),
@@ -53,10 +55,10 @@ def main():
         sys.exit("Bundles/hp_fonts still contains HKPixel fonts (game-derived): rebuild it with Galmuri only.")
 
     DIST.mkdir(exist_ok=True)
-    out = DIST / f"HollowPixels-{version()}.zip"
+    out = DIST / f"HollowPixelizer-{version()}.zip"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         for name, src in FILES:
-            # Files at the zip's root: Lumafly/Scarab unpack it into Mods/HollowPixels/ themselves.
+            # Files at the zip's root: Lumafly/Scarab unpack it into Mods/HollowPixelizer/ themselves.
             z.write(src, name)
     print(f"{out}  ({out.stat().st_size / 1e6:.1f} MB, {len(FILES)} files)")
     for name, _ in FILES:
