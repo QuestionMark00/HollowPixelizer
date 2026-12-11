@@ -1,0 +1,11 @@
+# Allowlist: only the mod's own source goes in the repository. Captures, dumps and anything made
+# from the game's art, fonts or music (compare/, HudArt/, fonts/, tools/chiptune/, ...) stay local.
+/*
+!/.gitignore
+!/*.cs
+!/HollowPixels.csproj
+!/README.md
+!/LICENSE-Galmuri.txt
+!/tools/
+/tools/*
+!/tools/*.py
